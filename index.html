@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Musa AI</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#0b1020;color:#f5f7ff;
+ font-family:Arial,sans-serif;min-height:100vh
+}
+header{
+ padding:22px 7%;border-bottom:1px solid #27304a;
+ display:flex;justify-content:space-between;align-items:center
+}
+.logo{font-size:25px;font-weight:bold;color:#91aaff}
+main{max-width:1050px;margin:45px auto;padding:20px}
+h1{font-size:38px;margin-bottom:8px}
+p{color:#aab4ce;line-height:1.6}
+.grid{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+ gap:16px;margin-top:30px
+}
+.card{
+ background:#151d33;border:1px solid #293653;
+ border-radius:15px;padding:22px
+}
+.card h3{margin-top:0}
+button{
+ background:#647cff;color:white;border:0;border-radius:9px;
+ padding:12px 17px;cursor:pointer;font-size:15px
+}
+input{
+ width:100%;padding:14px;background:#10182b;color:white;
+ border:1px solid #354361;border-radius:9px;margin:10px 0
+}
+#reply{
+ margin-top:15px;padding:15px;background:#151d33;
+ border-radius:10px;min-height:45px
+}
+footer{text-align:center;padding:30px;color:#8d9ab6}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">✦ Musa AI</div>
+ <span>Personal AI Assistant</span>
+</header>
+
+<main>
+ <h1>Welcome to Musa AI</h1>
+ <p>Your personal assistant for ideas, gadgets and creativity.</p>
+
+ <section class="grid">
+  <div class="card">
+   <h3>🤖 AI Chatbot</h3>
+   <p>Ask questions and explore ideas.</p>
+   <input id="question" placeholder="Type a message...">
+   <button onclick="askMusa()">Ask Musa AI</button>
+   <div id="reply">Your reply will appear here.</div>
+  </div>
+
+  <div class="card">
+   <h3>📱 Gadget Research</h3>
+   <p>Plan phone and gadget comparisons.</p>
+   <button onclick="show('Gadget research tools are coming soon!')">Open</button>
+  </div>
+
+  <div class="card">
+   <h3>📸 Instagram Studio</h3>
+   <p>Plan captions, hashtags and content.</p>
+   <button onclick="show('Instagram creator tools are coming soon!')">Open</button>
+  </div>
+
+  <div class="card">
+   <h3>🎨 Image Studio</h3>
+   <p>Plan images, posters and thumbnails.</p>
+   <button onclick="show('Image creation tools are coming soon!')">Open</button>
+  </div>
+
+  <div class="card">
+   <h3>🎬 Video Studio</h3>
+   <p>Plan AI videos and editing workflows.</p>
+   <button onclick="show('Video tools are coming soon!')">Open</button>
+  </div>
+
+  <div class="card">
+   <h3>⭐ Membership</h3>
+   <p>Free and paid customer plans.</p>
+   <button onclick="show('Membership system is coming soon!')">Open</button>
+  </div>
+ </section>
+</main>
+
+<footer>© 2026 Musa AI · Built step by step</footer>
+
+<script>
+function show(message){
+ document.getElementById("reply").textContent=message;
+}
+function askMusa(){
+ const q=document.getElementById("question").value.trim();
+ if(!q){show("Please type a question first.");return;}
+ show("Welcome! Musa AI's real AI brain will be connected in a later step. You asked: "+q);
+}
+</script>
+</body>
+</html>
